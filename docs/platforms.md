@@ -4,14 +4,14 @@ The same canonical research rules support two delivery routes: a local Skill pac
 
 | Host | Personal installation / entry | Capability boundary |
 |---|---|---|
-| Codex | `~/.agents/skills/market-war-room/`; invoke `$market-war-room` | Local Skill and consented managed runtime; use the README copy instructions and retain all runtime/license files |
+| Codex | `~/.agents/skills/market-war-room/`; invoke `$market-war-room` | Local Skill and consented managed runtime; use the README release-ZIP instructions and retain all runtime/license files |
 | Claude Code | `~/.claude/skills/market-war-room/`; invoke `/market-war-room` | Documented Skill convention; client discovery and complete research/runtime behavior need an actual client trial |
 | Other local Agent Skills clients | Use that client's documented Skill directory and invocation | Do not assume `.agents/skills` is universal or that it supports this package's tools |
 | Web ChatGPT / Claude / Gemini or similar hosts | Attach [llms-full.txt](../llms-full.txt), then explicitly request the research workflow | Reference guidance, not a local installation; use available authorized host tools or supplied sources |
 
 ## Local package
 
-Download the published `market-war-room-skill.zip` from the repository's [Releases](https://github.com/kenchen0929/market-war-room/releases) when available, verify its checksum, and extract its single `market-war-room/` directory into the host's supported Skill directory. If a destination exists, stop and review it before updating; do not overwrite an installed or dangling-symlink destination implicitly. Before the first release, use the [README source-copy instructions](../README.md#install).
+Download `market-war-room-skill.zip` and `SHA256SUMS` from the published [v0.1.0 release](https://github.com/kenchen0929/market-war-room/releases/tag/v0.1.0), verify the ZIP against its checksum entry, and extract its single `market-war-room/` directory into the host's supported Skill directory. If a destination exists, stop and review it before updating; do not overwrite an installed or dangling-symlink destination implicitly. For checkout-based development, use the [README source-copy instructions](../README.md#developer-option-install-from-source).
 
 For Claude Code, place the same complete directory under `~/.claude/skills/`, or under `.claude/skills/` in a specific project. Supporting references and scripts stay beside `SKILL.md`. `agents/openai.yaml` supplies Codex UI metadata; it does not install Claude subagents or make a team mandatory. See the [official Claude Code skill documentation](https://code.claude.com/docs/en/skills) and [Codex conventions](https://learn.chatgpt.com/docs/build-skills).
 

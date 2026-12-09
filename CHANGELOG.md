@@ -1,8 +1,14 @@
 # Changelog
 
-## 0.1.0 — Unreleased
+## Unreleased
 
-Initial public-edition draft; this heading is not a Git tag or published release.
+- Made the published release ZIP the primary installation route and kept source-copy installation as a developer option.
+- Aligned default discovery examples with managed web access and separated YouTube/Reddit evidence requirements into an advanced example.
+- Corrected release-status documentation and clarified that published tags and assets remain unchanged.
+
+## 0.1.0 — 2026-12-09
+
+[Published release](https://github.com/kenchen0929/market-war-room/releases/tag/v0.1.0).
 
 - Added generated LLM navigation/full-guide editions, an explicit cloud capability adapter and cross-platform installation guidance.
 - Added deterministic local skill ZIP/checksums/provenance, release notes and an allowlisted, manually dispatched GitHub Pages build.

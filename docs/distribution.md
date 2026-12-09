@@ -15,12 +15,16 @@ python3 -B -m unittest discover -s tests -v
 
 The guide uses a content fingerprint for its canonical input files. It namespaces section anchors, resolves included reference links internally, and points other links to canonical repository pages. `agents/openai.yaml` is local-client UI metadata, not cloud behavioral guidance. Source/dependency Python code is not presented as instructions for an ordinary cloud chat. Read the [cloud adapter](../references/cloud-use.md) for capability boundaries.
 
-## Prepare v0.1.0
+## Published release
 
-1. Review a clean commit containing fresh generated files. Re-run the checks above. Review the exact public file list and third-party notices.
+[v0.1.0](https://github.com/kenchen0929/market-war-room/releases/tag/v0.1.0) was published on 2026-12-09. Its tag and downloadable artifacts identify that released source. Documentation fixes on the default branch do not retroactively change those artifacts.
+
+## Prepare a subsequent release
+
+1. Choose a new version for any subsequent packaged release; update `VERSION` in the generator, add matching release notes, and update the changelog and installation links. Do not move or overwrite a published tag or its assets. Review a clean commit containing fresh generated files. Re-run the checks above. Review the exact public file list and third-party notices.
 2. Build from that commit using `python3 -B scripts/build_distribution.py --release`. This refuses modified/untracked source files and stale guides. Inspect `dist/build-info.json` and the actual ZIP member list. Local previews from a modified tree are allowed without `--release`, but must not be published as the release.
 3. Verify the GitHub account, destination `kenchen0929/market-war-room`, visibility and publication scope using the actual tool. The intended account is `kenchen0929`; stop on a mismatch. Follow the maintainer's per-push confirmation rule for branches and tags. Do not silently create a tag from an unreviewed default branch.
-4. Under actual publication authorization, tag the reviewed commit `v0.1.0` and publish the assets with [these release notes](releases/v0.1.0.md). The source tag, `build-info.json` commit and packaged version must agree. Existing releases/tags are not overwritten automatically. Do not commit ZIPs or venvs into Git.
+4. Under actual publication authorization, tag the reviewed commit with the chosen version and publish the assets with its matching release notes. See the [v0.1.0 notes](releases/v0.1.0.md) for the existing release. The source tag, `build-info.json` commit and packaged version must agree. Existing releases/tags are not overwritten automatically. Do not commit ZIPs or venvs into Git.
 5. Read back the release/tag/assets and verify downloaded checksums. A local build is not a published release.
 
 No release is created automatically on merge. CI checks freshness and builds artifacts without writes, installs or model calls. Publishing is an explicit maintainer action.
