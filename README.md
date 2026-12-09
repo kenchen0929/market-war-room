@@ -47,7 +47,20 @@ Choose the route that matches your host:
 | Claude Code | `~/.claude/skills/market-war-room/`; `/market-war-room` — documented convention, end-to-end client behavior not yet established |
 | Cloud conversation | Attach [llms-full.txt](llms-full.txt), then use its activation prompt; this is reference guidance, not a runtime installation |
 
-[Platform instructions](docs/platforms.md) explain project-local paths and capability boundaries. After a version is published, [Releases](https://github.com/kenchen0929/market-war-room/releases) provide `market-war-room-skill.zip`, the reading guide and checksums. Until then, use the source-copy instructions below. The local ZIP includes scripts, runtime metadata and notices; a four-file instruction-only archive is insufficient for the managed provider.
+### Recommended: install the release ZIP
+
+[v0.1.0 is available](https://github.com/kenchen0929/market-war-room/releases/tag/v0.1.0). Use the packaged release for a local installation; you do not need to clone this repository.
+
+1. Download [market-war-room-skill.zip](https://github.com/kenchen0929/market-war-room/releases/download/v0.1.0/market-war-room-skill.zip) and [SHA256SUMS](https://github.com/kenchen0929/market-war-room/releases/download/v0.1.0/SHA256SUMS). Compare the ZIP's SHA-256 with its entry in `SHA256SUMS`: use `shasum -a 256 market-war-room-skill.zip` on macOS/Linux or `Get-FileHash market-war-room-skill.zip -Algorithm SHA256` in PowerShell.
+2. Extract the ZIP into a temporary directory. It contains one `market-war-room/` folder; keep that complete folder and its contents intact.
+3. Move that folder into your host's skills directory from the table above. Stop if a `market-war-room` destination already exists, including a dangling symlink; review the existing installation before replacing it. Do not merge folders or create a second nested `market-war-room/market-war-room/` directory.
+4. Confirm the skill appears in your client's available skills; restart the client if discovery has not refreshed. Invoke `$market-war-room` in Codex or `/market-war-room` in Claude Code. For managed online research, continue with [setup](#set-up-online-research); offline supplied-material studies need no setup.
+
+The ZIP includes scripts, runtime metadata and license notices. A four-file instruction-only archive is insufficient for managed online research. [Platform instructions](docs/platforms.md) cover project-local paths and host capability boundaries. For cloud conversations, use the [single-file guide](#use-in-a-cloud-conversation) instead of treating the ZIP as an executable installation.
+
+### Developer option: install from source
+
+Use this route to work with the repository checkout or an unreleased revision. For the published version, prefer the release ZIP above.
 
 Download this repository from its GitHub page, or clone it using the URL shown by GitHub, then open a terminal in the extracted repository root. Install the runtime files shown below into a supported skills directory named `market-war-room`, keeping the folders intact. Repository examples and evaluation fixtures can stay in the downloaded checkout. The installed `scripts/` and `runtime/` folders provide the managed research entry point and its reviewed dependency manifest.
 
@@ -68,7 +81,7 @@ fi
 
 For a project-local installation, use `<your-project>/.agents/skills/market-war-room/` instead. On Windows, copy `SKILL.md`, `references/`, `agents/`, `runtime/`, `LICENSE`, and `THIRD_PARTY_NOTICES.md` into `$HOME/.agents/skills/market-war-room/`, plus `scripts/mwr.py` and `scripts/reach_worker.py` in its `scripts/` subdirectory, using your file manager or PowerShell. Contributor validators and browser-check scripts can stay in the checkout. Keep `LICENSE` with redistributed copies. Existing installations must be reviewed before replacement; do not keep competing copies with the same skill name.
 
-Confirm that `market-war-room` appears in your client's available skills; restart the client if discovery has not refreshed. Invoke it with `$market-war-room`.
+Confirm that `market-war-room` appears in your client's available skills; restart the client if discovery has not refreshed. Invoke `$market-war-room` in Codex or `/market-war-room` in Claude Code.
 
 Directory discovery follows the host client. Consult the [official Codex skills documentation](https://learn.chatgpt.com/docs/build-skills) if your client uses a different location.
 
@@ -126,10 +139,26 @@ Use this workspace, single-agent mode, and the default research budget.
 ```text
 $market-war-room
 Explore emerging learning-content opportunities for adults changing careers
-in Canada. Start with YouTube and Reddit, using public English sources.
+in Canada. Start with accessible public English web pages using the managed
+web search/read provider. Read original audience statements and supplier
+pricing where available; distinguish them from summaries and marketing.
 Compare topics, audience requests, and existing solutions. Recommend which
 directions deserve further investigation, with reasons to defer others.
 Deliver in English. Do not develop or publish a product.
+```
+
+### Advanced: require YouTube or Reddit evidence
+
+The bundled provider enables web and GitHub research, not dedicated YouTube/transcript or Reddit discussion access. A web search result does not establish access to the original content or comments. Use this example only with additional authorized tools or supplied original extracts:
+
+```text
+$market-war-room
+Investigate career-change learning needs in Canada using YouTube and Reddit.
+First confirm that authorized tools can retrieve the required original content,
+transcripts, dates, and discussions, or ask me for traceable supplied extracts.
+If required evidence is unavailable, explain the gap and agree a revised scope
+with me before continuing. Do not treat search snippets as verified cases.
+Deliver the report in English. Do not develop or publish a product.
 ```
 
 ### Work from supplied materials

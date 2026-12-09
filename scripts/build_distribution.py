@@ -138,7 +138,7 @@ source access, persistent storage or permission to install software.
 
 - [Complete single-file guide](llms-full.txt): Download or attach this text file for cloud conversations; it includes a short activation prompt and all research references.
 - [Installation and platform instructions]({REPO}#install): Codex, Claude Code and cloud-reading routes.
-- [Versioned downloads]({REPO}/releases): Local skill ZIP, single-file guide and SHA-256 checksums when a release is published.
+- [Versioned downloads]({REPO}/releases): Published local skill ZIP, single-file guide and SHA-256 checksums.
 - [Synthetic report preview](examples/offline-service-comparison/report.html): A fictional offline decision report, not real market validation.
 - [Security boundaries]({REPO}/blob/main/SECURITY.md): Runtime trust, privacy and access constraints.
 - [License and third-party notices]({REPO}/blob/main/THIRD_PARTY_NOTICES.md): Keep all applicable attribution.
