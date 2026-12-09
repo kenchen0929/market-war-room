@@ -1,0 +1,29 @@
+name: Offline package checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out submitted code
+        # actions/checkout v6.1.0; review upstream before changing the pin.
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Show runner Python
+        run: python3 --version
+      - name: Validate package
+        run: python3 -B scripts/validate.py
+      - name: Run offline regression tests
+        run: python3 -B -m unittest discover -s tests -v
+      - name: Verify generated reading editions
+        run: python3 -B scripts/build_distribution.py --check
+      - name: Build distribution without publication
+        run: python3 -B scripts/build_distribution.py --release

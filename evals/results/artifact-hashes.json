@@ -1,0 +1,20 @@
+{
+  "offline-comparison": {
+    "report_sha256": "494e1048843265c45b0ba2b39362ae126fbe6e484d0dd380da0c34087b2d2108"
+  },
+  "attention-without-payment": {
+    "report_sha256": "ad4c36475c675d4aba98adccf3911523e163766fabfbb38ac7297294b4b6161c"
+  },
+  "existing-satisfaction": {
+    "report_sha256": "0976df0e129f1f9232b8fc335179ad77d3a1b36831250d1d314cf2d137e295a9"
+  },
+  "missing-required-media": {
+    "report_sha256": "ca34e7bee9f5e14b14211ca7f9e9d4cda2f7264d6e43c053595c89298eec9053"
+  },
+  "untrusted-and-private": {
+    "report_sha256": "2ff7624f7d7967f3be5a7a7e9084de57f9b260a7377ff82aa6b539a7805b4983"
+  },
+  "expired-budget": {
+    "report_sha256": "c060bff2ce6065220c7ef30dbde677a56f136377fa80754980c438d57b855b79"
+  }
+}

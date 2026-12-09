@@ -1,0 +1,13 @@
+{
+  "repository": "Panniantong/Agent-Reach",
+  "commit": "8d9ecc1f5521fe7d223cde782aaa4005695e2671",
+  "url": "https://codeload.github.com/Panniantong/Agent-Reach/tar.gz/8d9ecc1f5521fe7d223cde782aaa4005695e2671",
+  "sha256": "fde315ff6c5b44d3c877248db80f6a8a53a388c6e63736e5fcb55b53e0bac988",
+  "version": "1.6.1",
+  "dependencies_sha256": "3675f82da312543bcfc71124576a91466e3a2a03efd71890f59687abb63ac57d",
+  "license_sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+  "channels": [
+    "web",
+    "github"
+  ]
+}

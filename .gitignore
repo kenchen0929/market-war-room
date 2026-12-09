@@ -1,0 +1,21 @@
+# Local research and private maintenance records
+.market/
+.local/
+agent-team/
+.codex/agents/
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated downloadable archives and Pages artifact
+/dist/

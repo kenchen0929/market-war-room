@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market War Room"
+  short_description: "Research markets and audience needs with traceable evidence"
+  default_prompt: "Use $market-war-room to research a market or idea and produce a source-backed HTML decision report in my preferred language."

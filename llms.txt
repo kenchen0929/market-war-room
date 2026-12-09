@@ -1,0 +1,15 @@
+# Market War Room
+
+> Evidence-based market research guidance, managed public-source research for local agents, and traceable HTML decision reports.
+
+This is a navigation index, not an installer. A reading guide does not grant tools,
+source access, persistent storage or permission to install software.
+
+## Start here
+
+- [Complete single-file guide](llms-full.txt): Download or attach this text file for cloud conversations; it includes a short activation prompt and all research references.
+- [Installation and platform instructions](https://github.com/kenchen0929/market-war-room#install): Codex, Claude Code and cloud-reading routes.
+- [Versioned downloads](https://github.com/kenchen0929/market-war-room/releases): Local skill ZIP, single-file guide and SHA-256 checksums when a release is published.
+- [Synthetic report preview](examples/offline-service-comparison/report.html): A fictional offline decision report, not real market validation.
+- [Security boundaries](https://github.com/kenchen0929/market-war-room/blob/main/SECURITY.md): Runtime trust, privacy and access constraints.
+- [License and third-party notices](https://github.com/kenchen0929/market-war-room/blob/main/THIRD_PARTY_NOTICES.md): Keep all applicable attribution.

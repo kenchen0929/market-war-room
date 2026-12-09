@@ -1,0 +1,6 @@
+# Preserve the exact bytes used by the reviewed runtime integrity manifest.
+runtime/*.txt text eol=lf
+runtime/*.json text eol=lf
+runtime/*.in text eol=lf
+scripts/*.py text eol=lf
+llms*.txt text eol=lf
