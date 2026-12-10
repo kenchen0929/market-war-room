@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Clarified actionable validation proposals, date/region evidence subsets, and staged reference loading for focused studies.
+
 - Made the published release ZIP the primary installation route and kept source-copy installation as a developer option.
 - Aligned default discovery examples with managed web access and separated YouTube/Reddit evidence requirements into an advanced example.
 - Corrected release-status documentation and clarified that published tags and assets remain unchanged.

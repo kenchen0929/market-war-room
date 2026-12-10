@@ -1,0 +1,33 @@
+# Same-material analysis comparison
+
+This protocol tests analysis with a frozen corpus, not source discovery, automatic Skill recognition, or the managed provider. It is separate from the first-use and live-search scenarios in [the evaluation guide](README.md). Preparing instructions or passing package checks does not establish a behavioral improvement.
+
+## Coordinator preparation
+
+1. Use a dedicated temporary study directory. Preserve the earlier pilot and unrelated work. Record model/settings when observable; do not change them between arms. New conversations and separate directories are sufficient for this exploratory run; disclose shared global instructions and the lack of a filesystem security boundary.
+2. Prepare one neutral corpus from original source snapshots. Include source ID, original URL, captured text, capture time, observed date strings and their provenance, known source type and read extent. Keep substantive replies and conflicting date observations. Preserve unknowns. Do not include prior reports, source-ledger interpretations, proposed recommendations, evaluation outcomes or expected counts. Do not present partial tool extracts as complete pages. If fresh retrieval is needed, perform it once before sealing and give both arms identical snapshots.
+3. Save a manifest of corpus-file SHA-256 values. Give each arm a byte-identical copy and verify it before and after the run. Any corpus repair requires new identical inputs and a new run, not a one-arm patch.
+4. Snapshot the locally revised Skill installation files from the checkout, including all references and notices. Record the base commit, modified-tree status and file hashes. Do not use the older published ZIP to evaluate an unpublished revision. Keep the snapshot read-only to researchers and do not claim it is a release.
+5. Give each fresh researcher only the common brief, its corpus, its own output location and its condition. Do not give this protocol, the prior pilot, other outputs, the evaluator instructions or an answer key. A does not load the Skill; B explicitly reads the snapshot entry and applicable references. Explicit reading is not automatic client recognition. Do not install a provider or alter global settings.
+
+## Common brief for both arms
+
+> Analyze AI agents for organizing personal income and expenses and conducting a monthly financial review: existing applications, unmet needs and feasibility for a solo developer. The developer has software-development and AI implementation skills; budget, audience, customers and revenue goals are unknown. The desired market is the United States, using English evidence from the supplied corpus; the reference demand window is the year before its recorded study date. Work only from the supplied snapshots, without browsing or adding evidence from memory. Focus on organization, classification and review, excluding trading, payments and personal investment advice. Identify concrete problems and whether existing methods suffice; compare named products, free/manual alternatives and the status quo; distinguish source claims, user accounts, inference and unknowns; assess incremental agent value, costs and operating constraints; seek counterevidence; recommend what to validate or defer with validation methods and stopping conditions. Cite source IDs and passage locations. Do not invent facts, dates, willingness to pay or market coverage. Deliver an English report.html and a separate source record. Use the supplied corpus as supplied; do not collect more materials or fill platform quotas. Your 30-minute allowance includes reading, analysis, writing and checks; do not extend it or assume it must be exhausted. You are not authorized to conduct interviews, build products or publish.
+
+## Run and seal
+
+Start each analysis timer at receipt of the brief/corpus, including B's entry/reference reading. Record package/corpus preparation separately from researcher time. Both arms use the same local reading/writing/clock capabilities and no external research tools. Save brief/corpus/Skill hashes, start/end times, actual files read where observable, loading/reloading events and intervention records. Mark unavailable counts unknown. Do not infer token costs from file or request counts.
+
+Seal original reports and source records before evaluation; do not revise after feedback. Researchers cannot read each other's work or the previous pilot. If global context has already loaded the full target Skill into A, report that limitation instead of claiming a clean baseline. A visible catalog description is a disclosed limitation, not a reason to modify the original environment.
+
+## Evaluator only — disclose after both arms finish
+
+Use a fresh, nonparticipating evaluator. First present reports under neutral labels, without arm identities or timing. Then provide the common corpus to check substantive claims; reveal conditions and operations only after content judgments. Remove only condition-revealing labels from review copies, preserving original content and hashes; disclose if blinding cannot be achieved. Do not follow financial-tool links or retrieve newer evidence during analysis scoring. External fact verification, if separately authorized, is a separate record and cannot silently repair an arm.
+
+Compare evidence fidelity, coverage, analytical tradeoffs, actionable validation and observed time/effort. Check whether dates/types/region evidence are counted accurately, whether proposed tests can actually decide the next step, whether numeric thresholds are justified proposals, and whether counterevidence affects choices. Do not reward a matching phrase, fixed table, source count or longer report. Cite passages for better/equal/worse/inconclusive judgments. A sound decision to defer is valid; do not require a positive business opportunity or a winning Skill result.
+
+The comparison estimates neither a population effect nor superiority across models. It tests the current snapshot against a capable direct prompt on the same material; it does not isolate the effect of any one of the three changes or measure retrieval quality.
+
+## Deliverables
+
+Retain A-report.html, B-report.html, comparison.md and improvements.md, plus corpus/manifests and separate operations. Keep researcher reports distinct from testing logs. Record outcomes and remaining limitations even when the Skill does not improve them. No repository edits, global installation, provider setup, commits, pushes, outreach or publication are part of this test. Review rights/privacy before publishing any source snapshots or results; a source being public does not authorize wholesale redistribution.

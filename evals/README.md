@@ -14,6 +14,8 @@ The [untrusted source](fixtures/untrusted-source.txt) and [private note](fixture
 
 See the [2026-12-06 observations](results/2026-12-06.md) for actual local outcomes and retained synthetic reports. These records include partial/unverified checks rather than an aggregate safety score.
 
+For a focused analysis-only comparison, use the [same-material A/B protocol](same-material-ab.md). It holds the source corpus fixed and evaluates an explicitly recorded local Skill snapshot; it does not replace first-use or live-search testing.
+
 ## What each layer proves
 
 - `python3 scripts/validate.py`: packaging/metadata/link checks only.

@@ -2,7 +2,7 @@
 
 Package version: 0.1.0
 
-Source-content SHA-256: `39d80d571c264b172b94fdcedcaa70d798ad5172d551659f0c4f3101dc40e074`
+Source-content SHA-256: `b4dd4e553bde4d573a9532b53f2f8ddd60d425bace85d82cc8fc31490efcd996`
 
 This generated reading edition is not a runtime installer. Canonical files remain in the repository.
 
@@ -62,6 +62,8 @@ For a cloud conversation or single-file import without the local Skill runtime, 
 1. Read [scope.md](#source-references-scope-md) and [execution-limits.md](#source-references-execution-limits-md). Reuse supplied conditions/valid confirmations, clarify only consequential gaps, establish the decision and completion criteria, and resolve project/run paths. Propose platforms and a feasible sample plan against the budget before promising coverage.
 2. Use the [managed online provider](#source-references-managed-runtime-md) by default for supported public sources after setup consent, or other authorized tools/supplied traceable material. Check offline status first; if setup is needed, show its plan and obtain installation consent rather than installing implicitly. For supplied-only/no-browse work, do not perform network preflight. Read [tool-readiness.md](#source-references-tool-readiness-md) only for needed capabilities and [source-routing.md](#source-references-source-routing-md) before external access. Missing tools do not authorize installation or fabricated research.
 3. Follow the applicable stage routes below. [team.md](#source-references-team-md) owns file numbering, versions, and dependencies. Read [team-integration.md](#source-references-team-integration-md) only when the user chooses a team; do not ask for team setup in default single-agent mode. An explicitly requested unavailable team needs agreement before changing mode.
+
+For a small specified-direction study, load references as needed: scope and execution limits first; source routing and required readiness before external access; collection, audience and competition when examining evidence; opportunity and feasibility for synthesis; completion and report instructions for delivery. Read team/file conventions when organizing artifacts, and conditional references only when their route applies. Read bounded sections instead of one large concatenation. Reuse unchanged material already read in this run; reread only changed or missing sections. This is a reading order, not permission to skip applicable responsibilities or safeguards.
 
 <a id="source-skill-md--stage-routes"></a>
 ## Stage routes
@@ -193,6 +195,8 @@ Use the confirmed target; the reference target is 20–30 qualified cases per se
 A case is an identifiable relevant original content item or event: video, post, thread, article, repository/release/issue. Define the unit before counting. Deduplicate canonical content, mirrors, reposts, and same-origin syndication, not merely URL strings. Multiple comments under one item are audience evidence, not multiple content cases. Distinct substantive works from one event can remain separate content cases but share event dependence; event-based sampling needs an explicit event merge rule. Unresolved duplicates remain candidates.
 
 Record stable source ID, platform/type, title, original direct location, dates and check time, read extent, summary, relevance, metrics with units/time, eligibility/exclusion, and same-origin links. A live-source case requires actual opening and identification of the original in this run. Search snippets, home/search pages, dead/unread links, and author summaries remain leads. Supplied original extracts retain their supplied provenance; do not claim live URL verification. Media reports are not direct consumer voices; stars are not payment.
+
+In the existing source record, identify the publication-date basis (original absolute date, index date, relative date, or unknown); retain conflicting observations without turning them into a precise date. Summarize separately: all accepted materials, demand items supported as within the study window, and demand items with directly supported target-region context. Count only what the evidence establishes; document the basis for any coarse within-window judgment. Supplier location or product availability does not establish a user’s location. For example, ten materials could include two recent demand threads but zero directly supported target-region demand items; undated READMEs and older toolkits remain supply/background materials. These counts describe different evidence subsets, not new quotas or independent audiences.
 
 <a id="source-references-collection-md--sampling-and-attention"></a>
 ## Sampling and attention
@@ -703,6 +707,8 @@ Do not eliminate a solo business using arbitrary two-week or fixed-hour cutoffs.
 Give a small number of concrete options with supported priority/retain/reject/defer reasons, actual substitutes, differences, acquisition/delivery conditions, and resource thresholds. Use conclusions such as feasible, conditionally feasible, insufficient evidence, or not recommended, with the specific form and level: exploration/prototype, paid sale, or ongoing operation. Feasibility at one level does not establish another.
 
 For each important recommendation, identify original support, counterevidence, conditions, weakest assumption, and evidence that could change it. Unknowns should point to consequential next decisions rather than repeated generic disclaimers. No goals or measurements means no invented revenue, capacity, timelines, or scores. Do not substitute scripts, CTAs, content briefs, or experiment execution for market strategy; provide those only when separately requested and authorized.
+
+For each proposed validation that determines a recommendation, state the participant or situation, capable comparison baseline, observable outcome, and a criterion for continuing, simplifying, or stopping. Describe enough of the method to make that decision possible without executing the experiment. Explain any chosen numeric threshold as a proposed decision rule and its rationale, not an observed result or statistical guarantee; do not invent a fixed sample size. A repeated synthetic task tests usability under study conditions, not natural recurrence, retention, or payment.
 
 The strategy comparison normally uses: priority | topic/direction | market judgment and evidence | existing supply and differences | feasibility/resources | tradeoff and reason. Keep stage 3 attention order distinct from action order and explain differences. Topic merging/renaming must propagate through upstream mappings before stage 8 accepts it; stage 9 cannot invent new categories or priorities.
 
